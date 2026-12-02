@@ -75,7 +75,7 @@ warnings.filterwarnings("ignore", category=RuntimeWarning)
 # Fixed settings
 # ----------------------------------------------------------------------------
 BAUD = 115200            # always 115200 (must match Serial.begin() in the firmware)
-UNIT = 1000.0            # serial integers are counts of 1/1000 pF (milli-pF)
+UNIT = 1           # serial integers are counts of 1/1000 pF (milli-pF)
 MAX_DIM = 64             # largest rows/cols you can type into the boxes
 
 # "row,col,value"  e.g. "3,6,511238"  -> groups: row, col, value
@@ -317,7 +317,7 @@ def main():
     def handle(line):
         """Feed one serial line in. Returns True if it was a valid data line."""
         m = FRAME.match(line)
-        if m:                                        # end-of-frame marker with frame time (us)
+        if m:                                       # end-of-frame marker with frame time (us)
             if rec["on"]:
                 flush_frame(int(m[1]))
             return True
