@@ -4,7 +4,7 @@
 // ===== CapTIvate REGISTER_I2C Settings =====
 #define CAPT_I2C_ADDR     0x0A   // I2C address of the CapTIvate target MCU
 #define SENSOR_ID         0x00   // Sensor to read (0x00 = keypadSensor, per your setup)
-#define NUM_CYCLES         9    // Number of time cycles for this sensor
+#define NUM_CYCLES         1    // Number of time cycles for this sensor
 #define ELEMENTS_PER_CYCLE 1     // Elements measured per cycle (adjust per-cycle if uneven)
 
 // rx Cycle packet header is 6 bytes (0: CMD, 1: SensorID, 2: CycleID, 3-5: State(pressed or unpresseed)) 
